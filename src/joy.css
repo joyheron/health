@@ -1,0 +1,87 @@
+@font-face {
+	font-family: "Inclusive Sans";
+	src: url("fonts/InclusiveSans-VariableFont_wght.ttf") format("truetype");
+	font-style: normal;
+	font-weight: 300 700;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Inclusive Sans";
+	src: url("fonts/InclusiveSans-Italic-VariableFont_wght.ttf") format("truetype");
+	font-style: italic;
+	font-weight: 300 700;
+	font-display: swap;
+}
+
+:root {
+	--spacer-xxs: 0.25rem;
+	--spacer-xs: 0.5rem;
+	--spacer-sm: 0.75rem;
+	--spacer-base: 1.25rem;
+	--spacer-md: 2rem;
+	--spacer-lg: 3.25rem;
+	--container-width: 70ch;
+
+	font-size: 1.25rem;
+}
+
+body {
+	font-family: "Inclusive Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+	margin: auto;
+	max-width: var(--container-width);
+	padding: var(--spacer-sm);
+
+	line-height: 1.75;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	line-height: 1.25;
+}
+
+ul {
+	padding: 0 var(--spacer-base);
+}
+ul > li + li {
+	margin-top: var(--spacer-xs);
+}
+ul[role=list],
+ol[role=list] {
+	list-style: none;
+}
+
+button {
+	border-radius: var(--spacer-xs);
+	padding: var(--spacer-xxs) var(--spacer-xs);
+	border: 1px solid gray;
+	margin: var(--spacer-xs) 0;
+}
+
+button + a,
+a + button {
+	margin-left: var(--spacer-xxs);
+}
+
+:focus {
+	outline: 2px solid lightskyblue;
+	outline-offset: var(--spacer-xxs);
+}
+
+.visually-hidden {
+	clip: rect(0 0 0 0);
+	clip-path: inset(50%);
+	height: 1px;
+	overflow: hidden;
+	position: absolute;
+	white-space: nowrap;
+	width: 1px;
+}
+
+iframe {
+	width: 100%;
+	min-height: 15rem;
+}
+
+th, td {
+	padding: var(--spacer-sm);
+}
