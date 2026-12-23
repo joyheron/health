@@ -1,5 +1,5 @@
 export default function (eleventyConfig) {
-  eleventyConfig.addPassthroughCopy("src/joy.css");
+  eleventyConfig.addPassthroughCopy("src/*.css");
   eleventyConfig.addPassthroughCopy("src/fonts");
 
   return {

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "eleventy",
-    "serve": "eleventy --serve"
+    "serve": "eleventy --serve --port=3591"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.2.0"

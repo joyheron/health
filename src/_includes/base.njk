@@ -6,8 +6,14 @@
     <title>{{ title }}</title>
     <meta name="description" content="{{ description }}">
     <link rel="stylesheet" href="{{ '/joy.css' | url }}">
+    <link rel="stylesheet" href="{{ '/health.css' | url }}">
   </head>
   <body>
+    <header>
+      <nav aria-label="Main Navigation">
+        <a href="{{ '/' | url }}">Joy of Health</a>
+      </nav>
+    </header>
     <main>
       {{ content | safe }}
     </main>
