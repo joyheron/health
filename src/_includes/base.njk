@@ -5,13 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ title }}</title>
     <meta name="description" content="{{ description }}">
+    <link rel="canonical" href="https://joyheron.com{{ page.url | url }}">
+    <meta property="og:site_name" content="The Joy of Health">
+    <meta property="og:title" content="{{ title }}">
+    <meta property="og:description" content="{{ description }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://joyheron.com{{ page.url | url }}">
+    {% if image %}
+    <meta property="og:image" content="https://joyheron.com{{ image | url }}">
+    {% endif %}
+    <meta name="twitter:card" content="{% if image %}summary_large_image{% else %}summary{% endif %}">
+    <meta name="twitter:title" content="{{ title }}">
+    <meta name="twitter:description" content="{{ description }}">
     <link rel="stylesheet" href="{{ '/joy.css' | url }}">
     <link rel="stylesheet" href="{{ '/health.css' | url }}">
   </head>
   <body>
     <header>
       <nav aria-label="Main Navigation">
-        <a href="{{ '/' | url }}"><em>Joy of Health</em></a>
+        <a href="{{ '/' | url }}"><em>The Joy of Health</em></a>
       </nav>
     </header>
     <main>

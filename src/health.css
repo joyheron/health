@@ -52,3 +52,12 @@ header {
 main {
 	margin-top: var(--spacer-lg);
 }
+
+.disclaimer {
+    background-color: var(--yellow);
+    padding: var(--spacer-xs) var(--spacer-sm)
+}
+
+.disclaimer[open] summary {
+    margin-bottom: var(--spacer-xs);
+}

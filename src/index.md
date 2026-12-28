@@ -30,7 +30,7 @@ own decisions.**
 
 Here I document _my_ journey to health.
 
-Growing up, I displayed some symptoms of autism spectrum disorder (ASD).
+Growing up, I displayed some symptoms of [autism spectrum disorder (ASD)]({{ '/autism' | url }}).
 The extent of the severity I cannot now with certainty deterimine,
 because my memories are fallible and unsure. What I can say for certain is
 that my general lifestyle (particularly my diet) skewed my the projection
@@ -51,7 +51,7 @@ And there was is cure to autism anyway, right?
 
 So what's the point in even trying?
 
-I now have qualms about the ASD diagnostic criteria themselves,
+I now have [qualms]({{ '/autism#qualms' | url }}) about the ASD diagnostic criteria themselves,
 but more importantly,
 in the five years since then, I have made steps in my health journey,
 primarily with nutrition and supplementation, which have improved my
@@ -62,7 +62,8 @@ What were the steps that I took which improved my health?
 
 The following list is categorized chronologically by the steps that I took:
 
-* Cutting out sugar &mdash; resulted in me losing 5kg (~10lbs) without trying and likely prevented me from developing diabetes in the long term
+* Cutting out sugar &mdash; resulted in long term weight loss and
+  cravings for food that are much more healthy
 * B Vitamins (primarily from liver) &mdash; gave me more energy than I was aware was actually possible
 * Vitamin D3
 * Prebiotic (plantains, green bananas, yams) and Probiotic (sauerkraut, yogurt, kefir) foods &mdash; provided the basis for an improvement in my microbiome
