@@ -110,8 +110,9 @@ figure it out because I was in survival mode, also having to deal with my
 disregulated nervous system.
 
 What has helped me with these issues has been a protocol for improving
-methylation using supplemental topical B12. Methylation is a chemical
-process: it just means adding a methyl group to a molecule in the body.
+methylation using [supplemental topical B12]({{ '/b12' | url }}).
+Methylation is a chemical process: it just means adding a methyl group
+to a molecule in the body.
 This process is so involved in our body's biochemistry that when
 methylation isn't running smoothly, other processes slow down or come to
 a halt, and when it does, the body prioritises the processes which are

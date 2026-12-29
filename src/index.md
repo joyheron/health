@@ -69,7 +69,7 @@ The following list is categorized chronologically by the steps that I took:
 * Prebiotic (plantains, green bananas, yams) and Probiotic (sauerkraut, yogurt, kefir) foods &mdash; provided the basis for an improvement in my microbiome
 * Thiamine (Vitamin B1) &mdash; decreased brain fog and memory issues and also possibly prevented some serious complications with my pregnancy
 * Probiotic Yogurt (particularly Bifidobacterium Longum 1714) &mdash; **permanently reversed my sensory anxiety 🎉** so that I no longer have any issues with filtering noise in loud places
-* Transdermal Vitamin B12 &mdash; resolved brain fog, increased cognitive speed and understanding, increased nasal breathing, increased energy, increased ability to participate in and understand social interaction, increased desire in understanding and participating in social interaction
+* [Transdermal Vitamin B12]({{ '/b12' | url }}) &mdash; resolved brain fog, increased cognitive speed and understanding, increased nasal breathing, increased energy, increased ability to participate in and understand social interaction, increased desire in understanding and participating in social interaction
 
 Overtime, I hope to flesh out each of these points with a separate post
 linking to references and describing my personal experience in more detail.
