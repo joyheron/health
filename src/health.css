@@ -51,6 +51,7 @@ header {
 
 main {
 	margin-top: var(--spacer-lg);
+	container-type: inline-size;
 }
 
 .disclaimer {
@@ -60,4 +61,30 @@ main {
 
 .disclaimer[open] summary {
     margin-bottom: var(--spacer-xs);
+}
+
+dt {
+    font-weight: 600;
+}
+
+dd {
+    margin-left: 0;
+}
+
+.dl-grid {
+    display: grid;
+}
+
+@container (max-width: 40rem) {
+    .dl-grid dd {
+        margin-bottom: var(--spacer-sm);
+    }
+}
+
+@container (min-width: 40rem) {
+    .dl-grid {
+        grid-column-gap: var(--spacer-sm);
+        grid-template-columns: auto auto;
+        max-width: max-content;
+    }
 }

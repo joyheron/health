@@ -15,7 +15,7 @@ The [autism diagnostic criteria](https://www.autismspeaks.org/autism-diagnostic-
 Growing up, I always felt a bit out of place, like I didn't quite belong.
 
 I've always managed well in school and work, since those are my special
-interests, but social interaction would leave me exhausted, requring me to
+interests, but social interaction would leave me exhausted, requiring me to
 shut off my brain for hours to be able to function again.
 And grocery shopping? 😳 Put me in a grocery store for 20 minutes with
 the incessant background noise, scraping of cart wheels and pinging of
@@ -52,11 +52,11 @@ me and spend a good deal of energy following those interests.
 needs to be healed.**
 
 In my experience, the majority of my autism symptoms stemmed from a
-disregulated nervous system linked to a toxic microbiome and poor methylation.
+dysregulated nervous system linked to a toxic microbiome and poor methylation.
 
-### Disregulated Nervous System
+### Dysregulated Nervous System
 
-The nervous system is linked to the microbiome,
+The nervous system is linked to the microbiome.
 Our nervous system has two halves, the sympathetic nervous system which
 works via the "fight and flight" response and the parasympathetic nervous
 system which allows us to "rest and digest". Because the sympathetic
@@ -70,7 +70,7 @@ Repeatedly. All the time. Without cessation.
 
 Sound familiar?
 
-For individuals who suffer from a disregulated nervous system, routines
+For individuals who suffer from a dysregulated nervous system, routines
 and rituals can be very helpful. Using the same bowl every day can be
 helpful. Tapping your fingers or rocking yourself
 can help your nervous system to regulate so that you can find the strength
@@ -78,8 +78,8 @@ to face another day (or hour).
 
 **Main point: The ASD diagnostic criteria focus on the symptoms of
 repetitive behaviors and rituals, but do not identify the _reason_ why
-those repetitive behaviors are necessary: a disregulated nervous system.
-There are many ways which can support or heal a disregulated nervous
+those repetitive behaviors are necessary: a dysregulated nervous system.
+There are many ways which can support or heal a dysregulated nervous
 system.**
 
 The main way that I've found to help regulate my nervous system is by
@@ -93,10 +93,10 @@ actually bacterial byproducts (e.g. good bacteria in our gut produce
 compounds which our body and other beneficial bacteria use to provide the
 signals that we need to regulate our own body).
 
-I've had so much improvement in my microbiome (a yogurt made the probiotic Bifidobacteria Longum 1714 was most helpful) that I believe I no longer meet that specific diagnostic criteria. I may still prefer to
+I've had so much improvement in my microbiome (a [yogurt made with the probiotic Bifidobacteria Longum 1714]({{ '/probiotic-yogurt' | url }}) was most helpful) that I believe I no longer meet that specific diagnostic criteria. I may still prefer to
 wear the same outfits in my capsule wardrobe over and over again, but that's my personality. I don't need to do it in order to regulate my
 nervous system. And grocery shopping? My body no longer registers it as
-being a danger because my audial sensory anxiety is completely gone.
+being a danger because my auditory sensory anxiety is completely gone.
 
 ### Poor Methylation
 
@@ -107,7 +107,7 @@ I felt like they were trying to convey a huge pile of information which
 far exceeded my ability to comprehend it (and I also felt shame for my
 inability to understand it). I also didn't have the energy to try to
 figure it out because I was in survival mode, also having to deal with my
-disregulated nervous system.
+dysregulated nervous system.
 
 What has helped me with these issues has been a protocol for improving
 methylation using [supplemental topical B12]({{ '/b12' | url }}).
@@ -121,7 +121,7 @@ the ability to understand small talk is just not that important).
 
 **Main Point: The ASD diagnostic criteria focus on deficits of social
 communication and interaction, but do not identify the _reason_ why
-the deficit exits. It may be a result of impaired chemical processes
+the deficit exists. It may be a result of impaired chemical processes
 (methylation) where the body and brain have prioritised other processes
 which are more necessary for survival. There are ways to improve
 methylation in the body which can improve these symptoms over time.**
@@ -129,8 +129,8 @@ methylation in the body which can improve these symptoms over time.**
 With an improvement in my methylation, I no longer have the feeling that
 my brain is running slower than the input in the world surrounding me.
 I'm no longer in survival mode and I find it interesting to watch the
-expressions on others faces and see if I can figure out what is going on.
-Which doesn't mean that I understand it &mdash; I've missed out of over
+expressions on others' faces and see if I can figure out what is going on.
+Which doesn't mean that I understand it &mdash; I've missed out on over
 three decades of opportunities to invest my brain in understanding my
 other fellow humans instead of having to fend for myself trying to survive
 in an overwhelming world. But the will is there and the energy is there.

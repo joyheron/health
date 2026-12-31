@@ -17,25 +17,25 @@ somewhere in the middle.
 The most powerful truth is that we are not destined to
 remain in our state of ill health. By improving factors in our lifestyle,
 we can shift the balance of our health in a positive direction.
-On the other side, other factors (sometimes ourside of our control,
+On the other side, other factors (sometimes outside of our control,
 sometimes fully in our control)
 can shift the balance in the other direction and negatively impact
 our health.
 
 **This site is intended primarily for myself. Writing helps me to
 formulate and structure my own ideas and opinions. Anything that I
-document here is as being helpful for my own health is (obviously)
+document here as being helpful for my own health is (obviously)
 anecdotal and everyone needs to do their own research and make their
 own decisions.**
 
 Here I document _my_ journey to health.
 
 Growing up, I displayed some symptoms of [autism spectrum disorder (ASD)]({{ '/autism' | url }}).
-The extent of the severity I cannot now with certainty deterimine,
+The extent of the severity I cannot now with certainty determine,
 because my memories are fallible and unsure. What I can say for certain is
-that my general lifestyle (particularly my diet) skewed my the projection
-of my health in a negative way, and taking certain perscription
-pharmaceutical medications resulted in a very obvious reduction in my cognative abilities. Anxiety, brain fog, and fatigue were such daily
+that my general lifestyle (particularly my diet) skewed the projection
+of my health in a negative way, and taking certain prescription
+pharmaceutical medications resulted in a very obvious reduction in my cognitive abilities. Anxiety, brain fog, and fatigue were such daily
 companions that I was not aware of their being abnormal.
 
 I've never received an official autism diagnosis, but,
@@ -47,7 +47,7 @@ colleagues was a torture instead of a pleasure.
 I didn't invest the energy in finding someone to give me a diagnosis
 because I was using all of my energy already to survive.
 
-And there was is cure to autism anyway, right?
+And there was no cure for autism anyway, right?
 
 So what's the point in even trying?
 
@@ -68,8 +68,8 @@ The following list is categorized chronologically by the steps that I took:
 * Vitamin D3
 * Prebiotic (plantains, green bananas, yams) and Probiotic (sauerkraut, yogurt, kefir) foods &mdash; provided the basis for an improvement in my microbiome
 * Thiamine (Vitamin B1) &mdash; decreased brain fog and memory issues and also possibly prevented some serious complications with my pregnancy
-* Probiotic Yogurt (particularly Bifidobacterium Longum 1714) &mdash; **permanently reversed my sensory anxiety 🎉** so that I no longer have any issues with filtering noise in loud places
+* [Probiotic Yogurt]({{ '/probiotic-yogurt' | url }}) (particularly Bifidobacterium Longum 1714) &mdash; **permanently reversed my sensory anxiety 🎉** so that I no longer have any issues with filtering noise in loud places
 * [Transdermal Vitamin B12]({{ '/b12' | url }}) &mdash; resolved brain fog, increased cognitive speed and understanding, increased nasal breathing, increased energy, increased ability to participate in and understand social interaction, increased desire in understanding and participating in social interaction
 
-Overtime, I hope to flesh out each of these points with a separate post
+Over time, I hope to flesh out each of these points with a separate post
 linking to references and describing my personal experience in more detail.
