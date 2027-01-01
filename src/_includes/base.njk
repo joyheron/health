@@ -29,5 +29,11 @@
     <main>
       {{ content | safe }}
     </main>
+    <footer>
+      <p>&copy; {{ page.date.getFullYear() }} <a href="https://joyheron.com" rel="author">Joy Heron</a> |
+        <a href="{{ '/all-topics/' | url }}">All Topics</a> |
+        <a href="{{ '/why-this-site/' | url }}">Why this site?</a>
+      </p>
+    </footer>
   </body>
 </html>

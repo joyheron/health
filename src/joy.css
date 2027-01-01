@@ -12,10 +12,12 @@
 }
 
 body {
+	--container-padding: var(--spacer-sm);
+
 	font-family: var(--font, "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif);
 	margin: auto;
 	max-width: var(--container-width);
-	padding: var(--spacer-sm);
+	padding: var(--container-padding);
 
 	line-height: 1.75;
 }

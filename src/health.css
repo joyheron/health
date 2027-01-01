@@ -18,8 +18,8 @@
 	--font: "Inclusive Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 
   --blue: hsl(230, 100%, 50%);
-  --indigo: hsl(260, 100%, 50%);
-  --yellow: hsl(58, 100%, 51%);
+  --indigo: hsl(260, 100%, 62%);
+  --yellow: hsl(60, 100%, 77%);
 }
 
 :focus:not(:focus-visible) {
@@ -45,18 +45,27 @@ a:hover {
     text-decoration-thickness: 0.125em;
 }
 
-header {
-	margin-top: var(--spacer-xl);
+body {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: calc(100vh - 2 * var(--container-padding));
+    grid-row-gap: var(--container-padding);
+}
+
+@media (min-width: 40rem) {
+    body {
+        --container-padding: var(--spacer-md);
+    }
 }
 
 main {
-	margin-top: var(--spacer-lg);
-	container-type: inline-size;
+    container-type: inline-size;
 }
 
 .disclaimer {
     background-color: var(--yellow);
-    padding: var(--spacer-xs) var(--spacer-sm)
+    padding: var(--spacer-xs) var(--spacer-sm);
+    margin: 0 calc(-1 * var(--spacer-sm));
 }
 
 .disclaimer[open] summary {

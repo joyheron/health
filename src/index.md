@@ -22,11 +22,10 @@ sometimes fully in our control)
 can shift the balance in the other direction and negatively impact
 our health.
 
-**This site is intended primarily for myself. Writing helps me to
-formulate and structure my own ideas and opinions. Anything that I
-document here as being helpful for my own health is (obviously)
-anecdotal and everyone needs to do their own research and make their
-own decisions.**
+<section class="disclaimer">
+These are my opinions, absolutely not medical advice.
+<a href="{{ '/why-this-site' | url }}">Read disclaimer.</a>
+</section>
 
 Here I document _my_ journey to health.
 
